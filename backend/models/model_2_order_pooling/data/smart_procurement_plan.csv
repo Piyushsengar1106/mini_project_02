@@ -1,0 +1,11 @@
+Ingredient,Forecast_Daily_Usage,Current_Stock,Unit,Supplier,Lead_Time,Purchase_Quantity,Estimated_Cost
+Chicken,2.32,7.85,kg,Supplier A,1,0.0,0.0
+Eggs,6.17,15.38,pieces,Supplier C,4,21.65,129.91
+Milk,5.73,15.0,liter,Supplier A,1,2.19,109.66
+Mutton,2.54,14.83,kg,Supplier C,2,0.0,0.0
+Onion,2.86,12.05,kg,Supplier C,3,2.26,79.18
+Paneer,2.92,13.49,kg,Supplier B,1,0.0,0.0
+Rice,2.84,7.880000000000001,kg,Supplier B,3,6.31,442.0
+Rohu Fish,3.02,16.46,kg,Supplier C,1,0.0,0.0
+Sugar,2.47,15.7,kg,Supplier A,1,0.0,0.0
+Tomato,2.75,16.990000000000002,kg,Supplier B,2,0.0,0.0

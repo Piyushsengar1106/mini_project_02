@@ -1,0 +1,7 @@
+Cluster_ID,Ingredient_Name,Outlet,Unit,Allocated_Quantity
+0,Coffee Beans,SHOP001,kg,10.32
+0,Coffee Beans,SHOP002,kg,4.04
+0,Coffee Beans,SHOP003,kg,5.86
+0,Milk,SHOP001,L,50.6
+0,Milk,SHOP002,L,19.8
+0,Milk,SHOP003,L,26.400000000000002

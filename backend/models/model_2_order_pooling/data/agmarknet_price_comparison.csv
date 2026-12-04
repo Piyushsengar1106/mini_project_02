@@ -1,0 +1,5 @@
+Item_Name,Supplier_Price,Unit,Commodity,Modal_Price,Mandi_Price_Per_Kg,Price_Difference,Difference_Percent
+Onion,35.0,kg,Onion,4500.0,45.0,-10.0,-22.22222222222222
+Rice,70.0,kg,Rice,3900.0,39.0,31.0,79.48717948717949
+Sugar,50.0,kg,Sugar,5725.0,57.25,-7.25,-12.663755458515283
+Tomato,40.0,kg,Tomato,2400.0,24.0,16.0,66.66666666666666

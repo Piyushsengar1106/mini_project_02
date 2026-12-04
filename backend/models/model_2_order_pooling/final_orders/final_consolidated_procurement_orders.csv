@@ -1,0 +1,7 @@
+Cluster_ID,Ingredient_Name,Allocated_Quantity,Unit,Supplier_Name,Price_per_Unit,Cost,Lead_Time_Days
+0,Coffee Beans,20.22,kg,Standard Market Supplier,650.0,13143.0,2
+0,Milk,22.61,L,Supplier C,50.0,1130.5,1
+0,Milk,17.78,L,Supplier C,50.0,889.0,1
+0,Milk,21.72,L,Supplier C,50.0,1086.0,1
+0,Milk,16.11,L,Supplier B,50.0,805.5,1
+0,Milk,18.580000000000013,L,Supplier A,50.0,929.0000000000007,1

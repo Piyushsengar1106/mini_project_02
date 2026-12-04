@@ -1,0 +1,4 @@
+PO_ID,Supplier,Total_Orders,Total_Cost,Total_Lead_Time
+CPSID-PO-001,Supplier A,1,109.66,1
+CPSID-PO-002,Supplier B,1,442.0,3
+CPSID-PO-003,Supplier C,2,209.09,4

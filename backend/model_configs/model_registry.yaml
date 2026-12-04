@@ -1,0 +1,25 @@
+models:
+  - name: demand_forecasting
+    purpose: Forecast product units sold from historical lag and calendar features
+    model_file: models/model_1_demand_forecasting/model_1_random_forest.joblib
+    version: 1.0.0
+    enabled: true
+    adapter: forecasting
+    input_schema: [Outlet, ProductId, Lag_1, Lag_7, Rolling_Mean_7, Rolling_Mean_14, DayOfWeek, Month, DayOfYear]
+    output_schema: [predictions, target, features]
+  - name: order_pooling
+    purpose: Cluster nearby restaurants with DBSCAN and Haversine and pool compatible open requirements
+    model_dir: models/model_2_order_pooling
+    version: 1.0.0
+    enabled: true
+    adapter: pooling
+    input_schema: [requirements, radius_km, min_restaurants]
+    output_schema: [groups, allocations, unpooled]
+  - name: route_optimization
+    purpose: Capacity-constrained multi-stop delivery routing with VROOM and OpenRouteService
+    model_dir: models/model_3_route_optimization
+    version: vroom-ors
+    enabled: true
+    adapter: routing
+    input_schema: [vehicles, jobs]
+    output_schema: [routes, unassigned]

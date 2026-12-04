@@ -1,0 +1,5 @@
+Order_ID,Ingredient,Unit,Supplier,Total_Required_Quantity,Lead_Time,Estimated_Total_Cost
+CPSID-POOL-001,Eggs,pieces,Supplier C,21.65,4,129.91
+CPSID-POOL-002,Milk,liter,Supplier A,2.19,1,109.66
+CPSID-POOL-003,Onion,kg,Supplier C,2.26,3,79.18
+CPSID-POOL-004,Rice,kg,Supplier B,6.31,3,442.0

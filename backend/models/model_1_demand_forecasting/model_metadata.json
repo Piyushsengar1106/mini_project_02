@@ -1,0 +1,21 @@
+{
+    "model_name": "CPSID Demand Forecasting",
+    "algorithm": "RandomForestRegressor",
+    "target": "Units_Sold",
+    "features": [
+        "Outlet",
+        "ProductId",
+        "Lag_1",
+        "Lag_7",
+        "Rolling_Mean_7",
+        "Rolling_Mean_14",
+        "DayOfWeek",
+        "Month",
+        "DayOfYear"
+    ],
+    "cutoff_date": "2025-08-10",
+    "train_start_date": "2025-01-17",
+    "train_end_date": "2025-08-09",
+    "test_start_date": "2025-08-10",
+    "test_end_date": "2025-09-30"
+}
